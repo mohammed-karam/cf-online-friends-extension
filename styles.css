@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 10px;
+  width: 250px;
+}
+
+input {
+  width: 100%;
+  margin: 5px 0;
+}
+
+button {
+  margin: 5px 2px;
+  padding: 5px;
+  cursor: pointer;
+}
+
+#friendsList {
+  list-style: none;
+  padding: 0;
+}
+
+#friendsList li {
+  padding: 4px 0;
+  border-bottom: 1px solid #eee;
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Codeforces Online Friends</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 10px;
+    }
+
+    input {
+      margin: 5px 0;
+      width: 100%;
+    }
+
+    button {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+
+<body>
+  <h3>Codeforces Online Friends</h3>
+
+  <label>API Key:</label>
+  <input type="text" id="apiKey">
+  <label>API Secret:</label>
+  <input type="text" id="apiSecret">
+  <button id="saveBtn">Save API</button>
+
+  <hr>
+
+  <label>My Handle:</label>
+  <input type="text" id="myHandle">
+  <button id="saveHandleBtn">Save Handle</button>
+
+  <hr>
+
+  <button id="refreshBtn">Refresh Friends</button>
+  <ul id="friendsList"></ul>
+
+  <!-- Load popup.js -->
+  <script src="popup.js"></script>
+</body>
+
+</html>
